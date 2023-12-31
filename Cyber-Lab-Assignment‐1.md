@@ -3,6 +3,17 @@
 ## Amass
 It is an open-source tool used for network mapping and information gathering.
 
+Used For:
+* Subdomain Enumeration.
+* Network Mapping.
+* Attack Surface Discovery.
+* Vulnerability Assessment.
+* Threat Intelligence Integration.
+* Penetration Testing.
+* Bug Bounty Hunting.
+* Security Research.
+* Incident Response.
+
 `amass enum -d google.com -log debug.txt -v`
 
 amass: This is the command-line tool for Amass.
