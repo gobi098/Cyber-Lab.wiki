@@ -57,6 +57,20 @@ nmap (Network Mapper) is a open-source tool for network discovery and security a
 
 # Vulnerability Analysis 
 
+## Nikto 
+
+Nikto is a open-source web server scanner that helps identify potential security vulnerabilities on web servers. 
+
+Nikto is  designed to perform tests on web servers to discover common issues and misconfigurations that could be exploited by attackers.
+
+Nikto also checks for server configuration items such as the presence of multiple index files, HTTP server options, and will attempt to identify installed web servers and software.
+
+`nikto -h http://192.168.232.11/ -o niktoresult.txt`
+
+![Screenshot 2024-01-02 183315](https://github.com/gobi098/Cyber-Lab/assets/43345588/6550a57b-a9e3-42be-9265-6646edd2c613)
+
+***
+
 ## Legion
 
 Legion tool is a semi-automated network penetration testing framework. Legion is very easy to operate. 
@@ -94,7 +108,6 @@ Nmap scripts are written in the Lua programming language and are used for tasks 
 # Web Application Analysis
 
 ## Burp Suite
-
 
 Burp Suite is a cybersecurity tool used for web application security testing. 
 
@@ -194,6 +207,42 @@ Hashcat versatility and speed make it a valuable tool for cybersecurity professi
 ***
 
 ## Hydra
+
+Hydra is a powerful online password-cracking tool that supports various protocols for attack. 
+
+Hydra is used to perform brute-force attacks to guess login credentials such as usernames and passwords. 
+
+Hydra supports a wide range of protocols and services including HTTP, HTTPS, FTP, SMB, SSH, Telnet, and more.
+
+Hydra is only applicable for commonly used password it cant be used for complicated passwords.
+
+`hydra -l demo -P /usr/share/wordlists/rockyou.txt ssh://192.168.232.126`
+
+![Screenshot 2024-01-02 180931](https://github.com/gobi098/Cyber-Lab/assets/43345588/9ad56725-6af9-4955-b71f-7fa522ad20c3)
+
+***
+
+## John The Ripper
+
+John the Ripper is a open-source password cracking software. 
+
+John the Ripper is designed to identify weak passwords by performing various types of attacks on password hashes. 
+
+John the Ripper supports a variety of hash algorithms and password hash formats. 
+
+John the Ripper doesn't need any username to crack the password, if we give the hash value it will give the password.  
+
+`ssh2john id_rsa > hash.txt`
+
+`john --wordlist=/usr/share/wordlists/rockyou.txt hash.txt`
+
+![Screenshot 2024-01-02 181804](https://github.com/gobi098/Cyber-Lab/assets/43345588/63eb1dc0-caca-4999-85f9-31c10279b257)
+
+***
+
+
+
+
 
 
 
