@@ -424,7 +424,7 @@ Clang supports multiple platforms and aims to deliver fast and reliable code gen
 
 # Wireless Attacks
 
-##Wifite
+## Wifite
 
 Wifite is a Python script designed for automated wireless auditing. 
 
