@@ -482,6 +482,43 @@ Weevely supports password-protected access, encryption, and has a modular archit
 
 ***
 
+## Netcat
+
+Netcat (nc) is a versatile command-line networking tool that facilitates reading and writing data across network connections. 
+
+Netcat can act as both a client and a server, making it useful for various tasks such as file transfer, port scanning, and remote command execution. 
+
+Netcat operates in both TCP and UDP modes, providing flexibility in network communication. 
+
+Netcat is known for its simplicity, it's often referred to as the "Swiss Army knife" for networking. 
+
+Netcat can establish reverse and bind shells, enabling remote access and control. 
+
+![Screenshot 2024-01-03 192507](https://github.com/gobi098/Cyber-Lab/assets/43345588/7b6771c6-07c1-4ab2-be60-ce28a42360db)
+
+![Screenshot 2024-01-03 192538](https://github.com/gobi098/Cyber-Lab/assets/43345588/e119816f-035b-4233-a239-6c10255481bf)
+
+***
+
+## Powersploit
+
+PowerSploit is a collection of PowerShell scripts designed for offensive security and penetration testing on Windows environments. 
+
+Powersploit is developed in PowerShell, it provides a range of post-exploitation modules, evasion techniques, and privilege escalation tools. 
+
+PowerSploit simplifies activities like credential theft, lateral movement, and persistence on compromised Windows systems. 
+
+Powersploit is widely used by security professionals for ethical hacking and red teaming exercises. 
+
+![Screenshot 2024-01-03 213327](https://github.com/gobi098/Cyber-Lab/assets/43345588/f33b0825-f1d0-4277-a60e-5747414b962b)
+
+To evade the antivirus in windows machine we can use antivirus bypass payload from powersploit by sending it to target window machine and create a listener in attacker machine to receive incoming traffic.
+
+![Screenshot 2024-01-03 213733](https://github.com/gobi098/Cyber-Lab/assets/43345588/d4218de5-b8d8-43e8-af1d-eaba30c0c173)
+
+***
+
+
 
 
 
