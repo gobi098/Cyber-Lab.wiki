@@ -462,6 +462,28 @@ Reaver is effective against poorly configured routers that have WPS enabled.
 
 ***
 
+# Post Exploitation Tools
+
+## Weevely
+
+Weevely is a lightweight and stealthy web shell that allows remote access and control over web servers. 
+
+Weevely can be easily deployed on compromised web applications for various tasks such as file manipulation, reconnaissance, and exploitation. 
+
+Weevely operates over HTTP or HTTPS, making it difficult to detect. 
+
+Weevely supports password-protected access, encryption, and has a modular architecture, enabling users to extend its functionalities. 
+
+![Screenshot 2024-01-03 183425](https://github.com/gobi098/Cyber-Lab/assets/43345588/08a88d52-1978-404e-a6f9-de0444402c59)
+
+![Screenshot 2024-01-03 183338](https://github.com/gobi098/Cyber-Lab/assets/43345588/6efc8270-4342-49f6-a91f-a92717710247)
+
+![Screenshot 2024-01-03 183322](https://github.com/gobi098/Cyber-Lab/assets/43345588/2b2fd344-01cb-45e7-80dd-9efbf11a9e78)
+
+***
+
+
+
 
 
 
