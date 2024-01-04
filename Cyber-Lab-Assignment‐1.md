@@ -518,6 +518,51 @@ To evade the antivirus in windows machine we can use antivirus bypass payload fr
 
 ***
 
+# Forensics
+
+## Binwalk
+
+Binwalk is a command-line tool used for analyzing binary files and firmware images. 
+
+Binwalk is primarily focused on identifying and extracting embedded file systems, compressed archives, and executable code within binary files. 
+
+Binwalk performs signature-based scanning to recognize common file types and structures. 
+
+Binwalk aids in reverse engineering, firmware analysis, and identifying hidden data in binary files. 
+
+Binwalk supports various architectures and file formats.
+
+***
+ 
+## Scalpel
+
+Scalpel is an open-source file carving tool used for recovering specific file types from disk images or raw partitions. 
+
+Scalpel operates based on predefined file headers and footers, allowing it to identify and extract specific file formats even from fragmented or damaged storage. 
+
+Scalpel simplifies the process of file recovery during digital forensics, data rescue, or incident response. 
+
+Users can define their file format signatures, making it versatile for various scenarios. 
+
+***
+
+## Bulk Extractor
+
+Bulk Extractor tool designed for scanning and extracting information from large volumes of data, such as disk images or file systems. 
+
+Bulk Extractor identifies patterns indicative of personally identifiable information (PII), email addresses, credit card numbers, and other sensitive data. 
+
+Bulk Extractor employs heuristics and regular expressions for data carving, making it effective in uncovering hidden information. 
+
+Bulk Extractor operates from the command line and outputs results in various formats for further analysis. 
+
+***
+
+
+
+
+ 
+
 
 
 
